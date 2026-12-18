@@ -1,6 +1,6 @@
 1
 00:00:00,300 --> 00:00:03,300
-DataLens: chat with your Microsoft Fabric semantic models.
+Fabric MCP Chatbot: chat with your Microsoft Fabric semantic models.
 
 2
 00:00:04,000 --> 00:00:08,000
@@ -12,7 +12,7 @@ Ask in plain English. No DAX needed.
 
 4
 00:00:15,500 --> 00:00:22,800
-DataLens picks the model, reads its schema, and writes and runs DAX through the Fabric MCP server, as you.
+The chatbot picks the model, reads its schema, and writes and runs DAX through the Fabric MCP server, as you.
 
 5
 00:00:23,500 --> 00:00:28,500

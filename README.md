@@ -1,4 +1,4 @@
-# 💬 DataLens – Fabric Semantic Model Chatbot
+# 💬 Fabric MCP Chatbot – Fabric Semantic Model Chatbot
 
 A Copilot-style chat app that answers business questions from the **Power BI / Fabric semantic models** in your
 workspace. It uses the **Fabric MCP server** to read model schemas and run DAX, and **Azure OpenAI** (Microsoft Entra ID,
@@ -45,7 +45,7 @@ table.
 
 ## 🎯 Overview
 
-DataLens lets anyone with access to a Fabric workspace ask questions such as *"Show United States sales by year with
+Fabric MCP Chatbot lets anyone with access to a Fabric workspace ask questions such as *"Show United States sales by year with
 profit margin"* and get a trustworthy answer. The LLM never sees your raw data store; it only calls two read-only MCP
 tools (`GetSemanticModelSchema`, `ExecuteQuery`) as the signed-in user, so **row-level security and Build permissions
 apply**.
@@ -129,8 +129,8 @@ Screenshots use the public AdventureWorks sample model; workspace identifiers ar
 ### Step 1: Clone and Install
 
 ```powershell
-git clone https://github.com/nikunj11itdhm/datalens-fabric-chatbot.git
-cd datalens-fabric-chatbot
+git clone https://github.com/nikunj11itdhm/Fabric-MCP-Chatbot.git
+cd Fabric-MCP-Chatbot
 
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -168,7 +168,7 @@ Confirm the account and tenant are the ones that can open the workspace. Prefer 
 
 ### Step 4: Grant Azure OpenAI Access (No Key)
 
-DataLens authenticates to Azure OpenAI with Microsoft Entra ID, so no API key is needed. Give your signed-in account
+Fabric MCP Chatbot authenticates to Azure OpenAI with Microsoft Entra ID, so no API key is needed. Give your signed-in account
 the **Cognitive Services OpenAI User** role on the Azure OpenAI resource:
 
 ```powershell
@@ -320,7 +320,7 @@ routing accurate, so edit them to match how your users speak.
 ## 🗂️ Repository Structure
 
 ```text
-datalens-fabric-chatbot/
+Fabric-MCP-Chatbot/
 ├── app/
 │   ├── agent.py              # Azure OpenAI tool-calling loop, system prompt, load_skill / list_semantic_models tools
 │   ├── config.py             # Environment-based configuration

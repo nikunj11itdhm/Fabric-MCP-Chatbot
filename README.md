@@ -7,6 +7,8 @@ table.
 
 > **Natural-language questions · Fabric MCP (schema + DAX) · Azure OpenAI with Entra ID · Insight + KPI cards + chart + table · Per-model skills**
 
+<img src="static/assets/microsoft-fabric.svg" alt="Microsoft Fabric" width="22" align="center"> **Built for Microsoft Fabric** – connects to your Fabric workspace through the Fabric MCP server.
+
 ![Welcome screen](docs/screenshots/01-welcome.png)
 
 ▶ **[Watch the ~1-minute demo](docs/demo.mp4)** – question → Fabric MCP → insight, KPI cards, chart and table.
@@ -39,6 +41,7 @@ table.
 - [❓ Troubleshooting](#-troubleshooting)
 - [🔐 Publishing Without Credentials](#-publishing-without-credentials)
 - [🛡️ Security Notes](#️-security-notes)
+- [™️ Trademarks](#️-trademarks)
 - [🤝 Contributing](#-contributing)
 
 ---
@@ -335,6 +338,8 @@ Fabric-MCP-Chatbot/
 ├── skills/
 │   └── SKILL.md              # Per-model guidance (starter template; regenerate for your workspace)
 ├── static/
+│   ├── assets/
+│   │   └── microsoft-fabric.svg  # Official Microsoft Fabric icon (see Trademarks)
 │   └── index.html            # Copilot-style chat UI (vanilla JS, inline SVG charts)
 ├── tests/
 │   ├── test_skills.py        # SKILL.md parsing, routing index, upsert
@@ -402,6 +407,17 @@ This repository contains **no secrets and no tenant-specific identifiers**:
   the bot at sensitive models.
 - The HTTP API has no authentication of its own. Run it locally, or place it behind your identity provider.
 - Tool output returned to the browser ("Show how I got this") can include model IDs and schema details.
+
+---
+
+## ™️ Trademarks
+
+Microsoft, Microsoft Fabric, Power BI and Azure are trademarks of the Microsoft group of companies. The Microsoft Fabric
+icon in `static/assets/microsoft-fabric.svg` comes from Microsoft's official icon set
+([@fabric-msft/svg-icons](https://www.npmjs.com/package/@fabric-msft/svg-icons)) and is used only next to the product name to
+show that this app connects to Microsoft Fabric, as permitted for documentation in
+[Microsoft's icon terms](https://learn.microsoft.com/fabric/fundamentals/icons). It is not this project's logo. This is an
+independent project that is **not affiliated with or endorsed by Microsoft**.
 
 ---
 

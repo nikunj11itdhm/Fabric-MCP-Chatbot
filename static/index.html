@@ -34,7 +34,11 @@
   main { flex:1; min-width:0; display:flex; flex-direction:column; }
   header { display:flex; align-items:center; justify-content:space-between; padding:12px 24px; }
   header .title { font-weight:600; color:var(--muted); }
-  .pill { font-size:12px; border:1px solid var(--line); background:var(--panel); border-radius:999px; padding:3px 10px; color:var(--muted); }
+  .pill { font-size:12px; border:1px solid var(--line); background:var(--panel); border-radius:999px; padding:3px 12px 3px 8px; color:var(--muted); display:inline-flex; align-items:center; gap:6px; }
+  .mf { width:16px; height:16px; flex:none; }
+  nav h2 { display:flex; align-items:center; gap:6px; }
+  .powered { display:inline-flex; align-items:center; gap:8px; margin:-12px 0 28px; padding:6px 14px; border:1px solid var(--line); border-radius:999px; background:var(--panel); font-size:13px; color:var(--muted); }
+  .powered .mf { width:20px; height:20px; }
   #scroll { flex:1; overflow:auto; scroll-behavior:smooth; }
   .col { max-width:780px; margin:0 auto; padding:0 24px; }
 
@@ -129,18 +133,19 @@
 <nav>
   <div class="brand"><div class="logo"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg></div><span class="appname"></span></div>
   <button class="newchat" id="newchat"><span style="font-size:18px;line-height:1">＋</span> New chat</button>
-  <h2>Semantic models</h2>
+  <h2><img class="mf" src="/static/assets/microsoft-fabric.svg" alt="">Semantic models</h2>
   <div id="models"><div class="ws">Loading…</div></div>
   <div class="ws" id="ws">Workspace: …</div>
 </nav>
 
 <main>
-  <header><span class="title">Fabric Insights</span><span class="pill" id="pill">Connected via Fabric MCP</span></header>
+  <header><span class="title">Fabric Insights</span><span class="pill" id="pill"><img class="mf" src="/static/assets/microsoft-fabric.svg" alt="Microsoft Fabric">Connected to Microsoft Fabric via MCP</span></header>
   <div id="scroll"><div class="col" id="log">
     <section id="welcome">
       <div class="logo"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg></div>
       <h1>Hi, how can I help?</h1>
       <p>Ask questions about the semantic models in your Fabric workspace.</p>
+      <div class="powered"><img class="mf" src="/static/assets/microsoft-fabric.svg" alt="Microsoft Fabric">Powered by Microsoft Fabric MCP</div>
       <div class="cards">
         <button class="card"><b>Explore</b>What data is available in this workspace?</button>
         <button class="card"><b>Sales</b>Top 5 product categories by sales in AdventureWorks</button>

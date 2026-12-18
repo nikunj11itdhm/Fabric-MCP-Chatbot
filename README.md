@@ -10,7 +10,7 @@ table.
 ![Welcome screen](docs/screenshots/01-welcome.png)
 
 ▶ **[Watch the ~1-minute demo](docs/demo.mp4)** – question → Fabric MCP → insight, KPI cards, chart and table.
-  📝 [Read the transcript](docs/demo-transcript.md) · [Subtitles (.srt)](docs/demo.srt)
+  Subtitles: [demo.srt](docs/demo.srt)
 
 ---
 
@@ -330,7 +330,6 @@ datalens-fabric-chatbot/
 │   └── visuals.py            # KPI cards / chart / table builder and follow-up suggestions
 ├── docs/
 │   ├── demo.mp4              # ~1 minute product demo
-│   ├── demo-transcript.md    # Timeline, on-screen captions and suggested voice-over
 │   ├── demo.srt              # Subtitles for the demo
 │   └── screenshots/          # README images
 ├── skills/
